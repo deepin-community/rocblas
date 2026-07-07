@@ -1,0 +1,12 @@
+use-generic-blas-for-reference.patch
+remove-use-of-pip-and-virtualenv.patch
+mark-known-bugs.patch
+make-openmp-optional.patch
+move-tensile-library-into-versioned-subdir.patch
+Enable-changing-directory-for-test-data.patch
+print-kernel-name-for-missing-attribute-error.patch
+verbose-tensile-source-kernel-build.patch
+Skip-git-requirement.patch
+Use-local-mathjax.patch
+Extend-docs-conf.py-for-offline-build.patch
+drop-Cijk_Ailk_Bjlk_4xi8-as-workaround.patch

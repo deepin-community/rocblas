@@ -1,0 +1,83 @@
+---
+include: ../../../../clients/include/rocblas_common.yaml
+
+Definitions:
+  - &square_sizes
+    - { scan: [ 512..8192..512 ], N: *c_scan_value, M: *c_scan_value, K: *c_scan_value, lda: *c_scan_value, ldb: *c_scan_value, ldc: *c_scan_value }
+
+
+Tests:
+  - name: gemm_ex_bench_const_nk
+    category: bench
+    function: gemm_ex
+    precision:
+      - *hpa_half_precision
+      - *single_precision
+      - *double_precision
+    transA: [ N, T ]
+    transB: [ N, T ]
+    alpha: 1
+    incx: 1
+    incy: 1
+    N: 384
+    M: 2048..24576..2048
+    K: 384
+    lda: 24576 # m or k, depends on transA
+    ldb: 384 # k or n, depends on transB
+    ldc: 24576
+    ldd: 24576
+
+  - name: gemm_ex_bench_const_mk
+    category: bench
+    function: gemm_ex
+    precision:
+      - *hpa_half_precision
+      - *single_precision
+      - *double_precision
+    transA: [ N, T ]
+    transB: [ N, T ]
+    alpha: 1
+    incx: 1
+    incy: 1
+    N: 2048..24576..2048
+    M: 384
+    K: 384
+    lda: 384
+    ldb: 24576
+    ldc: 384
+    ldd: 384
+
+  - name: gemm_ex_bench_const_mn
+    category: bench
+    function: gemm_ex
+    precision:
+      - *hpa_half_precision
+      - *single_precision
+      - *double_precision
+    transA: [ N, T ]
+    transB: [ N, T ]
+    alpha: 1
+    incx: 1
+    incy: 1
+    N: 384
+    M: 384
+    K: 2048..24576..2048
+    lda: 24576
+    ldb: 24576
+    ldc: 384
+    ldd: 384
+
+  - name: gemm_ex_bench_m_equals_n_equals_k
+    category: bench
+    function: gemm_ex
+    precision:
+      - *hpa_half_precision
+      - *single_precision
+      - *double_precision
+    transA: [ N, T ]
+    transB: [ N, T ]
+    alpha: 1
+    incx: 1
+    incy: 1
+    matrix_size: *square_sizes
+...

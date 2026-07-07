@@ -1,0 +1,3 @@
+clients/samples/example_c_dgeam.c
+clients/samples/example_hip_complex_her2.cpp
+clients/samples/example_sgemm_strided_batched.cpp

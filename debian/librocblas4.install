@@ -1,0 +1,5 @@
+usr/lib/*/librocblas.so.*
+usr/lib/*/rocblas/*/library/*.hsaco
+usr/lib/*/rocblas/*/library/*.co
+usr/lib/*/rocblas/*/library/*.dat
+debian/bin/bug/librocblas4 usr/share/bug

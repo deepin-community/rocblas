@@ -1,0 +1,2 @@
+usr/bin/rocblas-test      usr/libexec/rocm/librocblas4-tests
+debian/bin/run-tests      usr/libexec/rocm/librocblas4-tests

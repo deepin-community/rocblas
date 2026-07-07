@@ -1,0 +1,4 @@
+usr/share/doc/rocblas/LICENSE.md
+usr/include/rocblas/rocblas_module.f90
+usr/lib/*/rocblas/*/library/TensileManifest.txt
+usr/bin/rocblas*

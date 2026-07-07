@@ -1,0 +1,11 @@
+Document: librocblas-doc
+Title: rocBLAS Documentation
+Author: Advanced Micro Devices, Inc.
+Abstract: Documentation describing the design and use of the rocBLAS library.
+Section: Programming
+
+Format: HTML
+Index: /usr/share/doc/librocblas-dev/html/index.html
+Files: /usr/share/doc/librocblas-dev/html/*.html
+
+

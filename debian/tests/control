@@ -1,0 +1,5 @@
+Test-Command: rocm-test-launcher /usr/libexec/rocm/librocblas4-tests/run-tests
+Features: test-name=librocblas4-tests
+Depends: pkg-rocm-tools, librocblas4-tests, libopenblas0-pthread, rocminfo
+Restrictions: skippable, allow-stderr
+Architecture: amd64

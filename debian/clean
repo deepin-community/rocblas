@@ -1,0 +1,5 @@
+html/
+docs/doxygen/html/
+docs/doxygen/xml/
+docs/sphinx/_toc.yml
+clients/common/__pycache__/rocblas_gentest.py

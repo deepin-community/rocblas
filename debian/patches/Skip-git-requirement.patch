@@ -1,0 +1,39 @@
+From: Christian Kastner <ckk@debian.org>
+Date: Fri, 4 Jul 2025 09:41:05 +0200
+Subject: Skip git requirement
+
+It appears to be used only for the git commit ID, which we can work
+around.
+
+Forwarded: not-needed
+---
+ library/CMakeLists.txt | 15 ++++++++-------
+ 1 file changed, 8 insertions(+), 7 deletions(-)
+
+diff --git a/library/CMakeLists.txt b/library/CMakeLists.txt
+index 762580d..a115ad8 100644
+--- a/library/CMakeLists.txt
++++ b/library/CMakeLists.txt
+@@ -146,14 +146,15 @@ if( BUILD_VERBOSE )
+   message( STATUS "\t==>CMAKE_SHARED_LINKER_FLAGS_RELEASE: ${CMAKE_SHARED_LINKER_FLAGS_RELEASE}" )
+ endif( )
+ 
+-find_package(Git REQUIRED)
+-
++# Debian: Pass in GIT_HASH_ROCBLAS manually
++#find_package(Git REQUIRED)
++#
+ # Get the git hash of the rocBLAS branch
+-execute_process(
+-          COMMAND "${GIT_EXECUTABLE}" rev-parse HEAD
+-          WORKING_DIRECTORY ${CMAKE_CURRENT_LIST_DIR}
+-          OUTPUT_VARIABLE GIT_HASH_ROCBLAS
+-          OUTPUT_STRIP_TRAILING_WHITESPACE)
++#execute_process(
++#          COMMAND "${GIT_EXECUTABLE}" rev-parse HEAD
++#          WORKING_DIRECTORY ${CMAKE_CURRENT_LIST_DIR}
++#          OUTPUT_VARIABLE GIT_HASH_ROCBLAS
++#          OUTPUT_STRIP_TRAILING_WHITESPACE)
+ 
+ #set the rocBLAS commit hash
+ set(rocblas_VERSION_COMMIT_ID "${GIT_HASH_ROCBLAS}")
