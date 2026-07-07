@@ -1,0 +1,4 @@
+usr/include/rocblas/rocblas.h
+usr/include/rocblas/internal
+usr/lib/*/cmake
+usr/lib/*/librocblas.so

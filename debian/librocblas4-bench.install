@@ -1,0 +1,2 @@
+usr/bin/rocblas-bench      usr/libexec/rocm/librocblas4-bench
+
