@@ -10,3 +10,4 @@ Skip-git-requirement.patch
 Use-local-mathjax.patch
 Extend-docs-conf.py-for-offline-build.patch
 drop-Cijk_Ailk_Bjlk_4xi8-as-workaround.patch
+fix-explicit-specialization-cannot-have-a-storage-class.patch

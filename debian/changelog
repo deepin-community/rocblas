@@ -1,3 +1,9 @@
+rocblas (6.4.4-4deepin1) unstable; urgency=medium
+
+  * fix explicit specialization cannot have a storage class
+
+ -- Chang Yang <yangchang@deepin.org>  Wed, 08 Jul 2026 18:32:45 +0800
+
 rocblas (6.4.4-4) unstable; urgency=medium
 
   [ Helmut Grohne ]
